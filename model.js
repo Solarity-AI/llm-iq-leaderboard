@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 // Renders one model's page (model.html?m=<slug>&mode=<mode>): its IQ per thinking mode, the full calculation
 // number by number, and every source number with its link. The mode in the URL picks the entry shown first;
 // without one (or with an unknown one) the model's best mode is shown. Every mode's working is listed too.

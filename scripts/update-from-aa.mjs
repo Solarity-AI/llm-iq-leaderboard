@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 // Refreshes data/models.json from the Artificial Analysis free Data API.
 // Needs AA_API_KEY. Run: npm run update
 // - updates every known model's per-mode Intelligence Index and release month

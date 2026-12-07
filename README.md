@@ -1,3 +1,6 @@
+<p align="center"><a href="https://solarityai.com"><img src="docs/assets/solarity-ai-logo.png" alt="Solarity AI" height="44"></a></p>
+<p align="center"><b>by <a href="https://solarityai.com">Solarity AI</a>™</b> · Always Better.</p>
+
 # LLM IQ Leaderboard
 
 [![LLM IQ Leaderboard: one IQ-style number for every frontier model and every thinking mode, with sources](og.png)](https://solarity-ai.github.io/llm-iq-leaderboard/)
@@ -55,3 +58,7 @@ Data: Artificial Analysis (attribution required by their API terms) and Tracking
 ## License
 
 Free to use, personally or inside your organization, under the [Solarity AI Use License](LICENSE). Selling, redistributing or publishing modified versions needs written permission from Solarity AI LLC. The scores come from Artificial Analysis and TrackingAI under their own terms.
+
+---
+Made by [Solarity AI](https://solarityai.com) · Always Better.
+© 2026 Solarity AI LLC. Solarity AI™ and the Solarity AI logo are trademarks of Solarity AI LLC. Free to use under the [Solarity AI Use License](LICENSE).

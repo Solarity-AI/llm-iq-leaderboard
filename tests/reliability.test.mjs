@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -48,6 +50,8 @@ test("sanityCheck refuses a new major index version, too few rows, or a mass sco
 
 test("the page shows a message instead of empty tables when data.js fails to load", () => {
   const app = readFileSync(new URL("../app.js", import.meta.url), "utf8");
-  assert.match(app.split("\n")[0], /typeof rows==="undefined"/);
-  assert.ok(app.split("\n")[0].includes('role="alert"'));
+  // the guard is the first statement, after the SPDX comment lines
+  const first = app.split("\n").find((l) => !l.startsWith("//"));
+  assert.match(first, /typeof rows==="undefined"/);
+  assert.ok(first.includes('role="alert"'));
 });
