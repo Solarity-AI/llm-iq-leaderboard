@@ -102,3 +102,12 @@ test("the arrows and the TrackingAI diamond are CSS shapes in the text colour, w
   assert.match(css, /\.calc li>span\{display:inline-block;min-width:72px\}/);
   assert.doesNotMatch(css, /\.calc li span\{/);
 });
+
+test("every echo of the visitor's own text wraps anywhere, so it never widens the page (guard for #171)", () => {
+  assert.match(css, /\.said\{overflow-wrap:anywhere\}/);
+  for (const f of ["app.js", "model.js", "render.js"]) {
+    const src = readFileSync(new URL(`../${f}`, import.meta.url), "utf8");
+    // Visitor text is shown in curly quotes; every quoted value must sit in the .said span.
+    for (const [m] of src.matchAll(/“[^”]*\$\{[^”]*”/g)) assert.match(m, /^“<span class="said">\$\{esc\([^)]*\)\}<\/span>”$/, `${f}: ${m}`);
+  }
+});

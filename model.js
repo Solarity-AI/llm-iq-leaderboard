@@ -82,7 +82,7 @@ if(i<0){
   const scored=order.map(t=>[t,score(t)]),best=Math.max(0,...scored.map(x=>x[1]));
   const near=best?scored.filter(x=>x[1]===best).slice(0,3).map(x=>x[0]):[];
   const named=near.map(t=>`<a href="${href(t.name)}">${esc(t.name)}</a>`).reduce((s,a,j,l)=>s+(j?(j===l.length-1?" or ":", "):"")+a,"");
-  main.innerHTML=`<section class="nf" aria-label="Model not found"><p class="lede">No model on the leaderboard matches “${esc(slug)}”. ${named?`Did you mean ${named}?`:"It may have left the top 10 of its kind."}</p><a class="btn" href="./">Open the leaderboard</a>${ranked}</section>`;
+  main.innerHTML=`<section class="nf" aria-label="Model not found"><p class="lede">No model on the leaderboard matches “<span class="said">${esc(slug)}</span>”. ${named?`Did you mean ${named}?`:"It may have left the top 10 of its kind."}</p><a class="btn" href="./">Open the leaderboard</a>${ranked}</section>`;
   return;
 }
 const name=order[i].name,rs=modelRows(name);
