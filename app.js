@@ -56,9 +56,9 @@ function render(){
     <td class="num hide-sm">${r.aa}</td>
     <td class="src hide-sm">${extLink(aaUrl(r.name),"Benchmark","Artificial Analysis model page")}${r.a?extLink(TA,"TrackingAI",tip(r)):""}</td></tr>`).join("");
   // The count, visible: "20 of 60 entries", or how many match the search.
-  const count=q?`<b>${hits.length}</b> of ${list.length} entries match “${esc(raw)}”${shown.length<hits.length?` · ${shown.length} shown`:""}`:`<b>${shown.length}</b> of ${list.length} entries`;
+  const count=q?`<b>${hits.length}</b> of ${list.length} entries match “<span class="said">${esc(raw)}</span>”${shown.length<hits.length?` · ${shown.length} shown`:""}`:`<b>${shown.length}</b> of ${list.length} entries`;
   document.getElementById("status").innerHTML=`${count}<span class="sr-only">, sorted by ${SORT_NAMES[sortKey]}, ${sortDir<0?"highest":"lowest"} first</span>`;
-  document.getElementById("rows").innerHTML=html||`<tr><td colspan="9" class="empty">No model, mode or company matches “${esc(raw)}”. <button type="button" class="clearbtn">Clear the search</button></td></tr>`;
+  document.getElementById("rows").innerHTML=html||`<tr><td colspan="9" class="empty">No model, mode or company matches “<span class="said">${esc(raw)}</span>”. <button type="button" class="clearbtn">Clear the search</button></td></tr>`;
   const left=hits.length-shown.length;
   document.getElementById("more").hidden=left<=0;
   document.getElementById("more-next").textContent=`Show ${Math.min(PAGE,left)} more`;

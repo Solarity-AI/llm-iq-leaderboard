@@ -93,7 +93,7 @@ test("an unknown model offers up to 3 close names as \"Did you mean\" links", ()
     assert.doesNotMatch(page.lede, /Did you mean/, slug);
     assert.match(page.lede, /It may have left the top 10 of its kind\./, slug);
   }
-  assert.match(modelPage("model.html?m=" + encodeURIComponent("<b>claude")).lede, /matches “&lt;b&gt;claude”\. Did you mean /);
+  assert.match(modelPage("model.html?m=" + encodeURIComponent("<b>claude")).lede, /matches “<span class="said">&lt;b&gt;claude<\/span>”\. Did you mean /);
 });
 
 test("an address that nearly matches exactly 1 model opens its page and corrects the address", () => {
@@ -208,4 +208,9 @@ test("previous and next say their direction in words; site.css draws the arrows,
     for (const a of nav.match(/<a [\s\S]*?<\/a>/g)) assert.match(a, /^<a href="model\.html\?[^"]+" rel="(prev|next)"><span class="sr-only">(Previous|Next) model: <\/span>[^<]+<\/a>$/, a);
   }
   assert.ok(navs.some(n => n.includes('rel="prev"')) && navs.some(n => n.includes('rel="next"')), "both directions are checked");
+});
+
+test("TC-149: a long unknown model address wraps inside the not-found box (regression: the page grew wider than a phone)", () => {
+  const long = "https://artificialanalysis.ai/models/" + "z".repeat(260);
+  assert.ok(modelPage("model.html?m=" + encodeURIComponent(long)).lede.includes(`“<span class="said">${long}</span>”`));
 });

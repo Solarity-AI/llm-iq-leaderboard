@@ -60,7 +60,7 @@ test("tab, search and sort are restored from the address and written back to it"
   assert.equal(b.el("sort").value, "rel-asc");
   assert.equal(b.el("th-rel").attrs["aria-sort"], "ascending");
   assert.equal(b.rows(), 5);
-  assert.match(b.el("status").innerHTML, /<b>5<\/b> of 17 entries match “deepseek”/);
+  assert.match(b.el("status").innerHTML, /<b>5<\/b> of 17 entries match “<span class="said">deepseek<\/span>”/);
   assert.equal(b.url(), "/llm-iq-leaderboard/?kind=open&q=deepseek&sort=rel&dir=asc");
 });
 
@@ -158,4 +158,18 @@ test("a link to a card (index.html#card-<slug>) opens that card", () => {
   later.ctx.location.hash = "#card-kimi-k3-1-pro";
   later.ctx.onhashchange();
   assert.equal(later.el("card-kimi-k3-1-pro").open, true);
+});
+
+test("TC-141: a long pasted search wraps inside the count and the no-match row (regression: the page grew wider than a phone)", () => {
+  const long = "https://artificialanalysis.ai/models/" + "x".repeat(42);
+  const b = board("?q=" + encodeURIComponent(long));
+  for (const id of ["status", "rows"]) assert.ok(b.el(id).innerHTML.includes(`“<span class="said">${long}</span>”`), id);
+});
+
+test("TC-142: the search box takes no more than the 80 characters the pages keep from the address (regression: a reload cut it)", () => {
+  const caps = ["../app.js", "../model.js"].map(f => [...readFileSync(new URL(f, import.meta.url), "utf8").matchAll(/"q"\)[^;\n]*?\.slice\(0,(\d+)\)/g)].map(m => +m[1]));
+  const box = readFileSync(new URL("../index.html", import.meta.url), "utf8").match(/<input[^>]*id="q"[^>]*>/)[0];
+  assert.match(box, /maxlength="80"/);
+  assert.deepEqual(caps, [[80], [80]], "app.js and model.js each cap the search at 80");
+  assert.equal(board("?q=" + "y".repeat(100)).el("q").value.length, 80);
 });

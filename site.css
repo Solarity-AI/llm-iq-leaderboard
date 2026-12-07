@@ -104,6 +104,8 @@ th[aria-sort="descending"],th[aria-sort="ascending"]{color:var(--fg)}
 .src a+a{margin-left:12px}
 .src a:hover{text-decoration-color:var(--gold)}
 .empty{padding:24px;color:var(--muted);white-space:normal}
+/* Text the visitor typed or pasted, echoed back: it wraps anywhere, so a long address never widens the page. */
+.said{overflow-wrap:anywhere}
 /* the count above the table, the phone sort menu, and "show more" under the first 20 rows */
 .listbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:-12px}
 .count{flex:1 1 0;min-width:0;margin:0;font:var(--t-meta)/1.5 var(--mono);color:var(--muted)}
