@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 // The local server behind `npm start` (scripts/serve.mjs): a malformed address must not stop it.
 import { test } from "node:test";
 import assert from "node:assert/strict";

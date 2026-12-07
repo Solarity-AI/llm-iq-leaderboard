@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this leaderboard, please cite it as below."
+title: "LLM IQ Leaderboard"
+type: software
+authors:
+  - name: "Solarity AI LLC"
+    website: "https://solarityai.com"
+repository-code: "https://github.com/Solarity-AI/llm-iq-leaderboard"
+url: "https://solarity-ai.github.io/llm-iq-leaderboard/"
+abstract: "Estimated IQ-style scores for the 10 strongest closed and 10 strongest open-weight language models, per thinking mode, derived from the Artificial Analysis Intelligence Index and TrackingAI's offline IQ test."
+keywords:
+  - llm
+  - leaderboard
+  - iq

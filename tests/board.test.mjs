@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 // The board (app.js) on a minimal stand-in DOM: the first 20 rows with "show more", a visible count, tab, search and
 // sort kept in the address (old #open / #closed links too), URL values checked against allowed lists, and model cards
 // highest IQ first.

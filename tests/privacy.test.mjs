@@ -1,10 +1,14 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const css = readFileSync(new URL("../fonts.css", import.meta.url), "utf8");
+// CSS comments (the SPDX copyright line names https://solarityai.com) are never fetched, so they are left out.
+const noComments = (s) => s.replace(/\/\*[\s\S]*?\*\//g, "");
+const css = noComments(readFileSync(new URL("../fonts.css", import.meta.url), "utf8"));
 const model = readFileSync(new URL("../model.html", import.meta.url), "utf8");
-const site = readFileSync(new URL("../site.css", import.meta.url), "utf8");
+const site = noComments(readFileSync(new URL("../site.css", import.meta.url), "utf8"));
 
 test("pages load no third-party resources (fonts are self-hosted)", () => {
   // canonical links are not fetched by browsers, so they are not loads

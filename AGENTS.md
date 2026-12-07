@@ -1,3 +1,6 @@
+# LLM IQ Leaderboard, by Solarity AI
+Built and maintained by Solarity AI LLC (https://solarityai.com). © 2026 Solarity AI LLC. Free to use under the Solarity AI Use License (LICENSE).
+
 # Rules for AI agents
 
 Verify: `npm run check` (build, `node --test`, and a check that the generated `data.js`, `index.html` and `model.html`
@@ -36,8 +39,10 @@ Artificial Analysis scores into `data/models.json`; models it cannot classify ar
 | `site.css`, `fonts.css`, `fonts/` | all styles (tokens from `DESIGN.md`); self-hosted fonts |
 | `data/models.json` | the 20 models: modes and scores from the refresh; `params`, `trackingai`, `aaNames` curated by hand |
 | `data.js` | GENERATED, ~5 KB; page slugs are the last item of each `META` entry |
-| `scripts/` | build, pick, serve, update-from-aa; `og-template.html` is the share image source |
-| `og.png` | share image: a 1200×630 headless Chrome screenshot of `scripts/og-template.html` |
+| `scripts/` | build, pick, serve, update-from-aa; `og-template.html` is the share image source, `social-preview-template.html` the GitHub social preview source |
+| `og.png` | share image: a 1200×630 headless Chrome screenshot of `scripts/og-template.html`, served by `npm start` so its fonts and corner logo load |
+| `docs/assets/` | the Solarity AI logo (README, share images) and `social-preview.png` (1280×640); not deployed |
+| `llms.txt`, `TRADEMARKS.md`, `CITATION.cff` | publisher facts; `llms.txt` deploys only once the `site.yml` copy list names it |
 | `robots.txt`, `sitemap.xml` | hand-written; the sitemap lists only the board |
 | `.github/` | `ci.yml` (pull request check), `site.yml` (refresh and deploy), issue form, PR template |
 
@@ -64,6 +69,7 @@ all 5 places together.
 | `privacy` | no third-party loads in `index.html`, `model.html`, `fonts.css`, `site.css`; the deployed-file list in `site.yml` |
 | `security` | a Content-Security-Policy without inline script and a referrer policy on both pages |
 | `serve` | `npm start`'s server (`scripts/serve.mjs`): a malformed address gets 400 and the server keeps running; content types |
+| `brand` | the Solarity AI attribution: author tag, footer, JSON-LD publisher, `llms.txt`, README, SPDX lines on every source file |
 | `update`, `reliability` | `scripts/update-from-aa.mjs` with stubbed fetches (no network, no key); the page's load-failure message |
 
 `tests/helpers.mjs` loads `data.js` (and `render.js`) in a `node:vm` sandbox, as the browser does.

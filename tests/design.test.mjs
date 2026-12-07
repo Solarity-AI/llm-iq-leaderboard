@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 // site.css follows DESIGN.md: the type scale (nothing under 12 px, every size a token), the 4 px spacing scale,
 // the color and type tokens listed in DESIGN.md's tables, and only characters the self-hosted fonts cover.
 import { test } from "node:test";

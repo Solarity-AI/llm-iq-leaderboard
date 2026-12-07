@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 // A model page (model.js) on a minimal stand-in DOM: the back link keeps the board's tab, search and sort across the
 // previous, next and mode links; an address that nearly matches 1 model opens it; an unknown model offers "Did you
 // mean" links; no model at all lists every model to pick from.

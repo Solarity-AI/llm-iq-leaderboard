@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Solarity AI LLC <https://solarityai.com>
+// SPDX-License-Identifier: LicenseRef-Solarity-AI-Use
 // Generates data.js from data/models.json and stamps cache-busting versions
 // on the asset URLs of both pages (index.html, model.html). Run: npm run build
 import { readFileSync, writeFileSync } from "node:fs";
