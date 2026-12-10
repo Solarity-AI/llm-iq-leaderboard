@@ -57,8 +57,10 @@ Data: Artificial Analysis (attribution required by their API terms) and Tracking
 
 ## License
 
-Free to use, personally or inside your organization, under the [Solarity AI Use License](LICENSE). Selling, redistributing or publishing modified versions needs written permission from Solarity AI LLC. The scores come from Artificial Analysis and TrackingAI under their own terms.
+Free to download and use, personally or inside your organization, under the [Solarity AI Use License](LICENSE). Selling, redistributing or publishing modified versions needs written permission from Solarity AI LLC.
+
+The scores come from Artificial Analysis and TrackingAI under their own terms.
 
 ---
 Made by [Solarity AI](https://solarityai.com) · Always Better.
-© 2026 Solarity AI LLC. Solarity AI™ and the Solarity AI logo are trademarks of Solarity AI LLC. Free to use under the [Solarity AI Use License](LICENSE).
+© 2026 Solarity AI LLC. Solarity AI™ and the Solarity AI logo are trademarks of Solarity AI LLC. Free to use under the [Solarity AI Use License](LICENSE); see [TRADEMARKS.md](TRADEMARKS.md).
