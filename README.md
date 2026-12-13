@@ -5,6 +5,10 @@
 
 [![LLM IQ Leaderboard: one IQ-style number for every frontier model and every thinking mode, with sources](og.png)](https://solarity-ai.github.io/llm-iq-leaderboard/)
 
+<!-- solarity-loc:start -->
+![~1,800 lines of code](.github/badges/lines-of-code.svg)
+<!-- solarity-loc:end -->
+
 One IQ-style number for each of the 10 strongest closed and 10 strongest open-weight language models, for every thinking mode they offer.
 
 **Live site:** https://solarity-ai.github.io/llm-iq-leaderboard/
