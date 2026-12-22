@@ -1,7 +1,7 @@
 {
   "name": "llm-iq-leaderboard",
   "private": true,
-  "description": "Estimated IQ-style scores for the 10 strongest closed and 10 strongest open-weight LLMs, per thinking mode",
+  "description": "Estimated IQ-style scores for 10 closed and 10 open-weight LLMs, per thinking mode",
   "author": {
     "name": "Solarity AI LLC",
     "url": "https://solarityai.com"
