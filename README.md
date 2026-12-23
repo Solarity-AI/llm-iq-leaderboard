@@ -3,19 +3,19 @@
 
 # LLM IQ Leaderboard
 
+**Live demo:** https://solarity-ai.github.io/llm-iq-leaderboard/
+
 [![LLM IQ Leaderboard: one IQ-style number for every frontier model and every thinking mode, with sources](og.png)](https://solarity-ai.github.io/llm-iq-leaderboard/)
 
 <!-- solarity-loc:start -->
 ![~1,800 lines of code](.github/badges/lines-of-code.svg)
 <!-- solarity-loc:end -->
 
-One IQ-style number for each of the 10 strongest closed and 10 strongest open-weight language models, for every thinking mode they offer.
+One IQ-style number for each of 10 closed and 10 open-weight language models, the highest scoring of each kind on this scale, for every thinking mode they offer.
 
-**Live site:** https://solarity-ai.github.io/llm-iq-leaderboard/
+## Top 3 on 2026-11-10
 
-## Top 3 today
-
-From the data refreshed on 2026-11-10 (the live site always shows the latest):
+From the data in this repository; the live site shows the date of its own data:
 
 | # | Model | Best mode | IQ |
 | --- | --- | --- | --- |
@@ -23,7 +23,17 @@ From the data refreshed on 2026-11-10 (the live site always shows the latest):
 | 2 | Gemini 4 Carbon (Google) | high | 136 |
 | 3 | Claude Opus 5.5 (Anthropic) | max | 135 |
 
-Strongest open-weight model: Kimi K3.1 Pro (Moonshot), thinking mode, IQ 128.
+Highest-scoring open-weight model on this scale: Kimi K3.1 Pro (Moonshot), thinking mode, IQ 128.
+
+## Start it with 1 command
+
+```
+npm start
+```
+
+It needs Node 22 or later and nothing else, and serves the board at http://localhost:8080. `npm start -- --check` loads every page once and stops.
+
+[What is proven](docs/what-is-proven.md) lists each claim with its test, and what has no proof yet.
 
 ## How scores are made
 
